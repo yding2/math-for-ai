@@ -3,17 +3,15 @@ layout: default
 title: Home
 ---
 
-![](assets/images/hero.png)
+<div class="hero">
+  <img src="assets/images/hero.png" alt="Hero">
 
-<p align="center" style="margin-top:-0.5rem; margin-bottom:0.3rem;">
-<small><strong>Illinois Institute of Technology</strong></small>
-</p>
-
-<h1 align="center">Mathematics for AI</h1>
-
-<p align="center">
-<i>Building the Mathematical Foundation Behind Modern Artificial Intelligence</i>
-</p>
+  <div class="hero-text">
+    <p>Illinois Institute of Technology</p>
+    <h1>Mathematics for AI</h1>
+    <p>Building the Mathematical Foundation Behind Modern Artificial Intelligence</p>
+  </div>
+</div>
 
 <p align="center">
 <a href="syllabus">📖 Syllabus</a> |
