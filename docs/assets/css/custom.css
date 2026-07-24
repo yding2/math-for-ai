@@ -183,7 +183,7 @@ a:hover {
     margin: 0.6rem 0;
 }
 
-.lerning-box li::before {
+.learning-box li::before {
     content: "✓";
     position: absolute;
     left: 0;
