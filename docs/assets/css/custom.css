@@ -62,6 +62,8 @@
 
 .nav-buttons a:hover {
     background: #7457E8;
+    transform: translateY(-2px);
+    transition: 0.2s ease;
 }
 
 a {
@@ -73,7 +75,7 @@ a:hover {
 }
 
 .course-intro{
-    max-width:800px;
-    margin:0 auto;
-    line-height:1.8;
+    max-width: 760px;
+    margin: 0 auto;
+    line-height: 1.8;
 }
