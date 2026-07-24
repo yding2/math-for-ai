@@ -115,3 +115,44 @@ a:hover {
     margin: 0 auto;
     line-height: 1.8;
 }
+
+.resource-grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 1.5rem 0 2rem;
+}
+
+.resource-card {
+  display: flex;
+  flex-direction: column;
+  width: 210px;
+  padding: 18px;
+  border: 1px solid #e3ddff;
+  border-radius: 12px;
+  background: #faf8ff;
+  color: #302060;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.resource-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(70, 45, 150, 0.12);
+  text-decoration: none;
+}
+
+.resource-icon {
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+}
+
+.resource-card strong {
+  margin-bottom: 4px;
+}
+
+.resource-card span:last-child {
+  font-size: 0.9rem;
+  color: #666;
+}
