@@ -175,22 +175,27 @@ a:hover {
     color: #4d2fc0;
 }
 
-.learning-box ul {
+.main-content .learning-box ul {
     list-style: none;
     padding-left: 0;
     margin-bottom: 0;
 }
 
-.learning-box li {
+.main-content .learning-box ul > li {
     position: relative;
     padding-left: 1.6rem;
     margin: 0.6rem 0;
 }
 
-.learning-box li::before {
+.main-content .learning-box ul > li::before {
     content: "✓";
     position: absolute;
     left: 0;
     color: #6c4ce6;
     font-weight: bold;
+
+    background: none;
+    width: auto;
+    height: auto;
+    border-radius: 0;
 }
