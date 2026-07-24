@@ -9,7 +9,7 @@ title: Home
   <div class="hero-text">
     <p>Illinois Institute of Technology</p>
     <h1>Mathematics for AI</h1>
-    <p>Building the Mathematical Foundation Behind Modern Artificial Intelligence</p>
+    <p>Building the Mathematical Foundations of Modern AI</p>
   </div>
 </div>
 
