@@ -47,21 +47,30 @@
     margin-bottom: 32px;
 }
 
+.nav-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0 32px;
+}
+
 .nav-buttons a {
-    background: #5B3FD3;
-    color: white;
-    padding: 10px 18px;
-    border-radius: 8px;
-    text-decoration: none;
-    margin: 0 12px;
-    transition: 0.2s;
-    display:flex;
-    justify-content:center;
-    gap:18px;
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #5b3fd3;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
 .nav-buttons a:hover {
     background: #7457E8;
+    color: white;
     transform: translateY(-2px);
     transition: 0.2s ease;
 }
