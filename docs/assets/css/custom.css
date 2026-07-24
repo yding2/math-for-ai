@@ -156,3 +156,24 @@ a:hover {
   font-size: 0.9rem;
   color: #666;
 }
+
+.learning-box {
+    background: #faf8ff;
+    border-left: 5px solid #6c4ce6;
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin: 24px 0;
+}
+
+.learning-box h2 {
+    margin-top: 0;
+    color: #4d2fc0;
+}
+
+.learning-box ul {
+    margin-bottom: 0;
+}
+
+.learning-box li {
+    margin: 10px 0;
+}

@@ -8,21 +8,28 @@ nav_order: 1
 
 # Week 1: Why Mathematics for AI?
 
+Artificial Intelligence is everywhere—but how does it actually work?
+
+In this week, we begin our journey by exploring why mathematics is the foundation of modern AI.
+
 ## Overview
 
 Artificial intelligence systems are built on mathematical ideas.
 
 In this week, we will explore what AI systems can do, where they can fail, and why mathematics is essential for understanding modern AI.
 
-## Learning Objectives
+#<div class="learning-box">
 
-By the end of this week, students should be able to:
+## 🎯 Learning Objectives
 
-- describe several common applications of artificial intelligence;
-- distinguish between an AI model, training data, and a prediction;
-- explain why AI systems can make mistakes;
-- identify mathematical ideas that appear in AI applications;
-- use simple Python code to explore data and model behavior.
+By the end of this week, you will be able to:
+
+- Describe common AI applications.
+- Explain why mathematics is important for AI.
+- Recognize the limitations of AI.
+- Run simple Python experiments.
+
+</div>
 
 ## Topics
 
