@@ -13,14 +13,18 @@ title: Home
   </div>
 </div>
 
-<p align="center">
-<a href="syllabus">📖 Syllabus</a> |
-<a href="schedule">📅 Schedule</a> |
-<a href="weeks/week01">📚 Weekly Modules</a> |
-<a href="https://github.com/yding2/math-for-ai">💻 GitHub</a>
-</p>
+<div class="nav-buttons">
+  <a href="syllabus">📖 Syllabus</a>
+  <a href="schedule">📅 Schedule</a>
+  <a href="weeks/week01">📚 Weekly Modules</a>
+  <a href="https://github.com/yding2/math-for-ai">💻 GitHub</a>
+</div>
 
-*Mathematics for AI* is an introductory course that bridges fundamental mathematics with modern AI applications. Instead of studying mathematics in isolation, we will learn mathematical concepts through real AI problems, including image recognition, recommendation systems, large language models, and optimization.
+<div class="course-intro">
+
+<p><em>Mathematics for AI</em> is an introductory course that bridges fundamental mathematics with modern AI applications. Instead of studying mathematics in isolation, we will learn mathematical concepts through real AI problems, including image recognition, recommendation systems, large language models, and optimization.</p>
+
+</div>
 
 ---
 

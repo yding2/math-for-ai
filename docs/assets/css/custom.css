@@ -33,11 +33,36 @@
 
 .hero-text p {
     margin: 0.3em 0;
+    color: rgba(255,255,255,0.85);
     font-size: 1rem;
-    letter-spacing: 1px;
+    letter-spacing: 0.5px;
     opacity: 0.9;
 }
 
 .main-content {
     max-width: 900px;
+    color: #444;
+    line-height: 1.8;
+}
+
+.nav-buttons a {
+    background: #5B3FD3;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin: 0 6px;
+    transition: 0.2s;
+}
+
+.nav-buttons a:hover {
+    background: #7457E8;
+}
+
+a {
+    color: #5B3FD3;
+}
+
+a:hover {
+    color: #7B5CFF;
 }
