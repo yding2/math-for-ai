@@ -46,23 +46,28 @@ In this week, we will explore what AI systems can do, where they can fail, and w
 
 <div class="resource-grid">
 
-<a class="resource-card" href="#">
-  <span class="resource-icon">📄</span>
-  <strong>Lecture Slides</strong>
-  <span>Week 1 slides</span>
-</a>
+<h3 class="resource-title">
+    <span class="resource-icon">📄</span>
+    Lecture Slides
+</h3>
 
-<a class="resource-card" href="#">
-  <span class="resource-icon">💻</span>
-  <strong>Python Notebook</strong>
-  <span>Introductory experiments</span>
-</a>
+<p>Week 1 slides</p>
 
-<a class="resource-card" href="#">
-  <span class="resource-icon">📝</span>
-  <strong>Homework</strong>
-  <span>Homework 1</span>
-</a>
+<h3 class="resource-title">
+    <span class="resource-icon">💻</span>
+    Python Notebook
+</h3>
+
+<p>Introductory experiments</p>
+
+
+<h3 class="resource-title">
+    <span class="resource-icon">📝</span>
+    Homework
+</h3>
+
+<p>Homework 1</p>
+
 
 </div>
 

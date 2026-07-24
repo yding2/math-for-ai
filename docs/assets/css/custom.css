@@ -124,37 +124,15 @@ a:hover {
   margin: 1.5rem 0 2rem;
 }
 
-.resource-card {
-  display: flex;
-  flex-direction: column;
-  width: 210px;
-  padding: 18px;
-  border: 1px solid #e3ddff;
-  border-radius: 12px;
-  background: #faf8ff;
-  color: #302060;
-  text-decoration: none;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.resource-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(70, 45, 150, 0.12);
-  text-decoration: none;
+.resource-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
 }
 
 .resource-icon {
-  font-size: 1.6rem;
-  margin-bottom: 8px;
-}
-
-.resource-card strong {
-  margin-bottom: 4px;
-}
-
-.resource-card span:last-child {
-  font-size: 0.9rem;
-  color: #666;
+    font-size: 1.5rem;
 }
 
 .learning-box {
@@ -175,27 +153,10 @@ a:hover {
     color: #4d2fc0;
 }
 
-.main-content .learning-box ul {
-    list-style: none;
-    padding-left: 0;
+.learning-box ul {
     margin-bottom: 0;
 }
 
-.main-content .learning-box ul > li {
-    position: relative;
-    padding-left: 1.6rem;
+.learning-box ul > li {
     margin: 0.6rem 0;
-}
-
-.main-content .learning-box ul > li::before {
-    content: "✓";
-    position: absolute;
-    left: 0;
-    color: #6c4ce6;
-    font-weight: bold;
-
-    background: none;
-    width: auto;
-    height: auto;
-    border-radius: 0;
 }
