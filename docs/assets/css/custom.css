@@ -160,9 +160,9 @@ a:hover {
 .learning-box {
     background: #faf8ff;
     border-left: 5px solid #6c4ce6;
-    border-radius: 8px;
-    padding: 18px 22px;
-    margin: 24px 0;
+    border-radius: 10px;
+    padding: 18px 24px;
+    margin: 2rem 0;
 }
 
 .learning-box h2 {
@@ -175,5 +175,5 @@ a:hover {
 }
 
 .learning-box li {
-    margin: 10px 0;
+    margin: 0.6rem 0;
 }

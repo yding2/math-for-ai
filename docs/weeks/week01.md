@@ -20,14 +20,16 @@ In this week, we will explore what AI systems can do, where they can fail, and w
 
 <div class="learning-box">
 
-## 🎯 Learning Objectives
+<h2>🎯 Learning Objectives</h2>
 
-By the end of this week, you will be able to:
+<p><strong>By the end of this week, you will be able to:</strong></p>
 
-- Describe common AI applications.
-- Explain why mathematics is important for AI.
-- Recognize the limitations of AI.
-- Run simple Python experiments.
+<ul>
+<li> ✓ Describe common AI applications.</li>
+<li> ✓ Explain why mathematics is essential for AI.</li>
+<li> ✓  Identify AI limitations.</li>
+<li> ✓  Run simple Python experiments.</li>
+</ul>
 
 </div>
 
