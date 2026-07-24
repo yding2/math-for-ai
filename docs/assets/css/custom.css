@@ -27,7 +27,7 @@
 .hero-text h1 {
     color: white;
     margin: 0.2em 0;
-    font-size: 4 rem;
+    font-size: 4rem;
     font-weight: 700;
 }
 
@@ -49,6 +49,7 @@
 
 .nav-buttons {
   display: flex;
+  flex-direction: row;
   justify-content: center;
   flex-wrap: wrap;
   gap: 12px;

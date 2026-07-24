@@ -17,7 +17,7 @@ title: Home
   <a href="syllabus">📖 Syllabus</a>
   <a href="schedule">📅 Schedule</a>
   <a href="weeks/week01">📚 Weekly Modules</a>
-  <a href="homewrok/index">📝 Homework</a>
+  <a href="homework/index">📝 Homework</a>
 </div>
 
 <div class="course-intro">
