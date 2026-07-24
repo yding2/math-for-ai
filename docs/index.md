@@ -5,9 +5,22 @@ title: Home
 
 ![](assets/images/hero.png)
 
-# Mathematics for AI
+<p align="center" style="margin-top:-0.5rem; margin-bottom:0.3rem;">
+<small><strong>Illinois Institute of Technology</strong></small>
+</p>
 
-> **Building the Mathematical Foundation Behind Modern Artificial Intelligence**
+<h1 align="center">Mathematics for AI</h1>
+
+<p align="center">
+<i>Building the Mathematical Foundation Behind Modern Artificial Intelligence</i>
+</p>
+
+<p align="center">
+<a href="syllabus">📖 Syllabus</a> |
+<a href="schedule">📅 Schedule</a> |
+<a href="weeks/week01">📚 Weekly Modules</a> |
+<a href="https://github.com/yding2/math-for-ai">💻 GitHub</a>
+</p>
 
 *Mathematics for AI* is an introductory course that bridges fundamental mathematics with modern AI applications. Instead of studying mathematics in isolation, we will learn mathematical concepts through real AI problems, including image recognition, recommendation systems, large language models, and optimization.
 
