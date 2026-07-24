@@ -1,3 +1,16 @@
+.site-title {
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: #2d1768;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.site-header {
+  min-height: 70px;
+}
+
+
 .hero {
     position: relative;
     width: 100%;
