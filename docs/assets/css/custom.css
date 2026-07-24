@@ -1,3 +1,35 @@
-h1 {
-    color: red;
+.hero {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 90%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+
+.hero-text h1 {
+    color: white;
+    margin: 0.2em 0;
+    font-size: 3rem;
+}
+
+.hero-text p {
+    margin: 0.3em 0;
+    font-size: 1.2rem;
 }
