@@ -18,7 +18,7 @@ Artificial intelligence systems are built on mathematical ideas.
 
 In this week, we will explore what AI systems can do, where they can fail, and why mathematics is essential for understanding modern AI.
 
-#<div class="learning-box">
+<div class="learning-box">
 
 ## 🎯 Learning Objectives
 
