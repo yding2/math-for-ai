@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Week 3
+parent: Weekly Modules
+nav_order: 3
 ---
 
 # Week 3: Functions and Optimization

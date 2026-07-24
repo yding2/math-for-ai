@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Week 2
+parent: Weekly Modules
+nav_order: 2
 ---
 
 # Week 2: Mathematical Models and Python

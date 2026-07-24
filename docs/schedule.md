@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Course Schedule
+nav_order: 3
 ---
 
 # Course Schedule
