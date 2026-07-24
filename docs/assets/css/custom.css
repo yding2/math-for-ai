@@ -184,3 +184,20 @@ a:hover {
 .learning-box ul > li {
     margin: 0.6rem 0;
 }
+
+.example-block {
+  margin: 1.25rem 0;
+  padding: 1rem 1.2rem;
+  border-left: 4px solid #6c4ce6;
+  background: #faf8ff;
+  border-radius: 8px;
+}
+
+.example-block h3 {
+  margin-top: 0;
+  color: #4d2fc0;
+}
+
+.example-block p {
+  margin-bottom: 0;
+}

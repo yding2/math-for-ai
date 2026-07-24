@@ -33,14 +33,12 @@ In this week, we will explore what AI systems can do, where they can fail, and w
 
 </div>
 
-## Topics
+## 📚 Topics
 
-- What is artificial intelligence?
-- Examples of AI in everyday life
-- Data, models, and predictions
-- What AI systems can and cannot do
-- AI failure cases
-- Why mathematics matters for AI
+- What is AI?
+- Why Mathematics?
+- First Python Experiment
+
 
 ## Course Materials
 
@@ -84,23 +82,40 @@ In this week, we will explore what AI systems can do, where they can fail, and w
 
 </div>
 
-## Examples and Applications
+<h2>💡 Examples</h2>
 
-### Image Recognition
+<div class="example-block">
 
-How does a computer decide whether an image contains a cat?
+<h3>Example 1: Image Recognition</h3>
 
-### Recommendation Systems
+<p>
+How can a computer recognize whether an image contains a cat?
+This example introduces the idea that images can be represented using numbers.
+</p>
 
-How does a streaming service recommend a movie?
+</div>
 
-### Generative AI
+<div class="example-block">
 
-How does a language model generate a response?
+<h3>Example 2: Movie Recommendation</h3>
 
-### Optimization
+<p>
+How can a recommendation system identify movies with similar features
+and suggest movies a user may like?
+</p>
 
-How can mathematics help us find the best possible solution?
+</div>
+
+<div class="example-block">
+
+<h3>Example 3: Optimization</h3>
+
+<p>
+How can mathematics help us find the rectangle with the largest possible area
+when the amount of fencing is fixed?
+</p>
+
+</div>
 
 ## Key Takeaway
 
