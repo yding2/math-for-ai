@@ -1,8 +1,8 @@
 ---
 layout: default
 title: Week X
-parent: Weekly Modules
-nav_order: X
+# parent: Weekly Modules
+# nav_order: X
 ---
 
 # Week X: Title
