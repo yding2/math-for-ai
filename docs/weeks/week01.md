@@ -33,12 +33,42 @@ In this week, we will explore what AI systems can do, where they can fail, and w
 
 </div>
 
-## 📚 Topics
+</div>
 
-- What is AI?
-- Why Mathematics?
-- First Python Experiment
+<h2>💡 Examples</h2>
 
+<div class="example-block">
+
+<h3>Example 1: Image Recognition</h3>
+
+<p>
+How can a computer recognize whether an image contains a cat?
+This example introduces the idea that images can be represented using numbers.
+</p>
+
+</div>
+
+<div class="example-block">
+
+<h3>Example 2: Movie Recommendation</h3>
+
+<p>
+How can a recommendation system identify movies with similar features
+and suggest movies a user may like?
+</p>
+
+</div>
+
+<div class="example-block">
+
+<h3>Example 3: Optimization</h3>
+
+<p>
+How can mathematics help us find the rectangle with the largest possible area
+when the amount of fencing is fixed?
+</p>
+
+</div>
 
 ## Course Materials
 
@@ -79,43 +109,6 @@ In this week, we will explore what AI systems can do, where they can fail, and w
     </span>
 </a>
 
-
-</div>
-
-<h2>💡 Examples</h2>
-
-<div class="example-block">
-
-<h3>Example 1: Image Recognition</h3>
-
-<p>
-How can a computer recognize whether an image contains a cat?
-This example introduces the idea that images can be represented using numbers.
-</p>
-
-</div>
-
-<div class="example-block">
-
-<h3>Example 2: Movie Recommendation</h3>
-
-<p>
-How can a recommendation system identify movies with similar features
-and suggest movies a user may like?
-</p>
-
-</div>
-
-<div class="example-block">
-
-<h3>Example 3: Optimization</h3>
-
-<p>
-How can mathematics help us find the rectangle with the largest possible area
-when the amount of fencing is fixed?
-</p>
-
-</div>
 
 ## Key Takeaway
 
