@@ -80,9 +80,11 @@ when the amount of fencing is fixed?
     <strong>Lecture Slides</strong>
 </div>
 
-<span class="resource-description">
+<a href="week01_slides.pdf" target="_blank">
+  <span class="resource-description">
     Week 1 slides
-</span>
+  </span>
+</a>
 
 </a>
 
